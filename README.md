@@ -35,7 +35,7 @@ cp .env.example .env
 
 **Proxy Logic:**
 You have two ways to handle proxies:
-1. **The Easy Way:** If you use a provider like BrightData where the `host`, `port`, and `password` are the same for every connection, put them in your `.env`. Then, just list your unique `username`s in `proxies.csv`.
+1. **The Easy Way:** If you use a provider like BrightData where the `host`, `port`, and `password` are the same for every connection, put them in your `.env`. Then, just list your unique `username` in `proxies.csv`.
 2. **The Custom Way:** If you have a list of totally different proxies, leave the proxy fields in `.env` blank and put everything (host, port, user, pass) into `proxies.csv`.
 
 ### 4. The Proxy List
