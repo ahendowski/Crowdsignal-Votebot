@@ -1,6 +1,8 @@
-# Autoscaling Crowdsignal Votebot
+# Crowdsignal Votebot
 
 A modular, concurrent voting bot for Crowdsignal (formerly Polldaddy) polls. This project uses Puppeteer to simulate real browser behavior and supports automated proxy rotation to handle high-volume voting tasks safely.
+
+*Disclaimer: This tool was built for use in a specific contest where automated voting was permitted. It is intended for educational or personal use only.  Always respect the Terms of Service of the platforms you interact with, the author is not responsible for any misuse of this code.*
 
 ## Key Features
 
@@ -61,6 +63,3 @@ python monitoring.py
 - **Browser:** Headless Puppeteer with custom delays to mimic human interaction.
 - **Proxy Handling:** Every bot instance gets its own anonymized tunnel via `proxy-chain`.
 - **Monitoring:** Scrapes result pages using Playwright and sends notifications via SMTP.
-
----
-*Disclaimer: This tool was built for use in a specific contest where automated voting was permitted. It is intended for educational or personal use only.  Always respect the Terms of Service of the platforms you interact with, the author is not responsible for any misuse of this code.*
