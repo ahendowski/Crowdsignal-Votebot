@@ -63,4 +63,4 @@ python monitoring.py
 - **Monitoring:** Scrapes result pages using Playwright and sends notifications via SMTP.
 
 ---
-*Disclaimer: This project is for educational purposes only. Always respect the Terms of Service of the platforms you interact with.*
+*Disclaimer: This tool was built for use in a specific contest where automated voting was permitted. It is intended for educational or personal use only.  Always respect the Terms of Service of the platforms you interact with, the author is not responsible for any misuse of this code.*
